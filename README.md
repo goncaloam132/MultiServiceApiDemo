@@ -1,4 +1,4 @@
-# IS Final - Multi-service ETL + XML Query (Dev Stack)
+# Multi-service ETL + XML Query (Dev Stack)
 
 A Dockerized demo stack with:
 - Next.js frontend acting as a BFF
